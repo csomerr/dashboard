@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <!-- Blocks the page from contacting any other website, so your data can't be sent anywhere. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Life Dashboard</title>
+  <meta name="theme-color" content="#f3f5f1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#101713" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Dashboard">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="main" tabindex="-1"></main>
+  <div id="toast" role="status"></div>
+  <nav id="nav" aria-label="Main"></nav>
+  <dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+  <noscript>This app needs JavaScript turned on.</noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
